@@ -124,7 +124,7 @@ jobs:
               ;;
           esac
 
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
         with:
           version: 12.5.1
           run_install: false
@@ -187,7 +187,7 @@ jobs:
           ref: ${{ github.ref }}
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
         with:
           version: 12.5.1
           run_install: false
@@ -238,7 +238,7 @@ jobs:
         if: ${{ inputs.commit_metadata == 'true' }}
         id: metadata_token
         # Long line on purpose: Actions rejects a shortened commit SHA.
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.RUNTIME_UPDATER_CLIENT_ID }}
           private-key: ${{ secrets.RUNTIME_UPDATER_PRIVATE_KEY }}

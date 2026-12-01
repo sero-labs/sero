@@ -115,7 +115,7 @@ jobs:
           command -v bash >/dev/null 2>&1 || { echo "::error::bash is missing from PATH"; exit 1; }
           command -v git >/dev/null 2>&1 || { echo "::error::git is missing from PATH"; exit 1; }
 
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
         with:
           version: 12.5.1
           run_install: false
