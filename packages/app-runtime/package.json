@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@sero-ai/common": "workspace:*",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
