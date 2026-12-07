@@ -88,7 +88,7 @@
     "@streamdown/code": "^1.1.0",
     "@streamdown/math": "^1.0.4",
     "@streamdown/mermaid": "^1.0.4",
-    "@tanstack/react-virtual": "^3.14.13",
+    "@tanstack/react-virtual": "^3.14.29",
     "@xyflow/react": "^12.12.1",
     "ai": "^6.0.336",
     "ansi-to-react": "^6.2.6",
