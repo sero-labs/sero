@@ -52,9 +52,9 @@
       ]
     },
     "npm": {
-      "version": "12.2.1",
-      "releasedAt": "2026-10-15T17:40:08.077Z",
-      "integrity": "sha512-bKCmFRVT/BB+YPEYbZwQ1XUI3N5t4xKSpU1MxOjo7z3iWzKBJ0ZXRC1xFdEN+TC7N5TdywaBzf2dMXGJq/e2PQ==",
+      "version": "12.2.3",
+      "releasedAt": "2026-11-18T00:32:29.486Z",
+      "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q==",
       "routineUpdates": "minor",
       "usedBy": [
         "sero-node",
@@ -73,7 +73,7 @@
     }
   },
   "container": {
-    "golangImage": "golang:1.26.3-bookworm@sha256:386d475a660466863d9f8c766fec64d7fdad3edac2c6a05020c09534d71edb4b",
+    "golangImage": "golang:1.26.11-bookworm@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52",
     "ubuntuImage": "ubuntu:24.04@sha256:33ceb71981b602c1a7443a53469e4dba065f7503eab3078a2d7a57a2ab987517",
     "nodeVersion": "24.22.2",
     "nodeSha256": {
@@ -84,7 +84,7 @@
   },
   "containerPolicy": {
     "golang": {
-      "version": "1.26.3",
+      "version": "1.26.11",
       "variant": "bookworm",
       "routineUpdates": "patch"
     },
@@ -93,7 +93,7 @@
     }
   },
   "containerReleasedAt": {
-    "golangImage": "2026-05-20T01:15:02.000Z",
+    "golangImage": "2026-11-24T19:23:04.553233Z",
     "ubuntuImage": "2026-08-10T00:00:00.000Z",
     "nodeVersion": "2026-10-27T23:59:59.999Z",
     "githubCliVersion": "2026-04-28T11:42:05.000Z"
