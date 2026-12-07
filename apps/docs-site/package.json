@@ -10,7 +10,7 @@
     "preview": "rspress preview"
   },
   "devDependencies": {
-    "@rspress/core": "^2.1.4",
+    "@rspress/core": "^2.1.5",
     "rspress-plugin-mermaid": "^1.0.3"
   }
 }
