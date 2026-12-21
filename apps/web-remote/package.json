@@ -17,11 +17,11 @@
     "@sero-ai/app-runtime": "workspace:@sero-ai/app-runtime@*",
     "@sero-ai/common": "workspace:*",
     "@sero-ai/ui": "workspace:*",
-    "@streamdown/cjk": "^1.0.5",
+    "@streamdown/cjk": "^1.0.6",
     "@streamdown/code": "^1.1.0",
-    "@streamdown/math": "^1.0.4",
-    "@streamdown/mermaid": "^1.0.4",
-    "lucide-react": "^1.78.0",
+    "@streamdown/math": "^1.1.0",
+    "@streamdown/mermaid": "^1.0.5",
+    "lucide-react": "^1.91.0",
     "react": "catalog:",
     "react-dom": "catalog:",
     "streamdown": "catalog:",
@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@module-federation/vite": "catalog:",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.0",
     "@tailwindcss/vite": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
@@ -40,6 +40,6 @@
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "catalog:",
-    "ws": "^8.23.0"
+    "ws": "^8.23.2"
   }
 }
