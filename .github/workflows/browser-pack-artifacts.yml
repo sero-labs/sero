@@ -129,7 +129,7 @@ jobs:
           version: 12.5.1
           run_install: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22.23.4
           cache: pnpm
@@ -192,7 +192,7 @@ jobs:
           version: 12.5.1
           run_install: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22.23.4
           cache: pnpm
@@ -238,7 +238,7 @@ jobs:
         if: ${{ inputs.commit_metadata == 'true' }}
         id: metadata_token
         # Long line on purpose: Actions rejects a shortened commit SHA.
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.RUNTIME_UPDATER_CLIENT_ID }}
           private-key: ${{ secrets.RUNTIME_UPDATER_PRIVATE_KEY }}
